@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siterra | Promotions &amp; On-Site Activations</title>
+    <meta name="description" content="Siterra is a Gauteng-based promotions and on-site activation agency delivering retail promotions, sampling, street teams, pop-ups, merchandising, and proof-of-execution reporting.">
+    <link rel="canonical" href="https://www.siterramedia.co.za/">
+    <meta property="og:url" content="https://www.siterramedia.co.za/">
+    <meta property="og:title" content="Siterra | Promotions &amp; On-Site Activations">
+    <meta property="og:description" content="Gauteng promotions and on-site activation agency for retail, sampling, street teams, pop-ups, and verified field execution.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans, Fraunces (Editorial Serif) & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom Tailwind Configuration matching IMG_4419.jpeg brand palette -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Fraunces', 'serif'],
+                    },
+                    colors: {
+                        creamCanvas: '#FAF7F2',
+                        paperCream: '#EFE3C8',
+                        terracotta: '#D96B38',
+                        ochre: '#E8B238',
+                        rust: '#A63A28',
+                        inkCharcoal: '#181715',
+                        warmStone: '#262421',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF7F2;
+            color: #181715;
+            overflow-x: hidden;
+        }
+        
+        /* Subtle tactile paper grain & architectural grid */
+        .bg-tactile-grid {
+            background-size: 44px 44px;
+            background-image: 
+                linear-gradient(to right, rgba(24, 23, 21, 0.04) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(24, 23, 21, 0.04) 1px, transparent 1px);
+        }
+
+        /* Editorial tactile cards */
+        .editorial-card {
+            background: #FFFFFF;
+            border: 1.5px solid rgba(24, 23, 21, 0.1);
+            box-shadow: 0 10px 30px -12px rgba(24, 23, 21, 0.08);
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+        }
+
+        .editorial-card:hover {
+            transform: translateY(-4px);
+            border-color: #D96B38;
+            box-shadow: 0 18px 36px -12px rgba(166, 58, 40, 0.16);
+        }
+
+        /* Dark section card */
+        .dark-editorial-card {
+            background: #22201D;
+            border: 1px solid rgba(239, 227, 200, 0.12);
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease;
+        }
+
+        .dark-editorial-card:hover {
+            transform: translateY(-4px);
+            border-color: #E8B238;
+        }
+
+        /* Cut-out paper shadow effect for logo */
+        .cutout-tile {
+            filter: drop-shadow(1px 2px 2px rgba(24, 23, 21, 0.22));
+            transition: transform 0.25s ease;
+        }
+        .logo-group:hover .cutout-tile:nth-child(odd) {
+            transform: translateY(-1.5px) rotate(-1deg);
+        }
+        .logo-group:hover .cutout-tile:nth-child(even) {
+            transform: translateY(-1.5px) rotate(1deg);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-terracotta/20 selection:text-rust">
+
+    <!-- ===================================================================== -->
+    <!-- 1. STICKY EDITORIAL NAVIGATION BAR                                    -->
+    <!-- ===================================================================== -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-50 bg-creamCanvas/90 backdrop-blur-xl border-b border-inkCharcoal/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-22 py-3">
+                
+                <!-- Custom SVG Cut-Out Brand Logo matching IMG_4419.jpeg -->
+                <a href="#" class="logo-group inline-flex flex-col items-center focus:outline-none" aria-label="Siterra Promotions Agency Home">
+                    <svg viewBox="0 0 340 86" class="h-12 sm:h-14 w-auto overflow-visible" role="img" aria-label="SiTErra PROMOTIONS AGENCY">
+                        <!-- S: Cream cutout with terracotta letter & dark offset shadow -->
+                        <g class="cutout-tile">
+                            <polygon points="8,12 48,10 51,60 6,58" fill="#EFE3C8" />
+                            <text x="27" y="49" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="40" fill="#181715" dx="-2" dy="2">S</text>
+                            <text x="27" y="49" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="40" fill="#D96B38">S</text>
+                        </g>
+                        <!-- i: Ochre yellow cutout with terracotta dot & dark stem -->
+                        <g class="cutout-tile">
+                            <polygon points="55,8 78,12 80,61 53,59" fill="#E8B238" />
+                            <circle cx="66" cy="20" r="4.5" fill="#D96B38" stroke="#181715" stroke-width="1.2" />
+                            <rect x="62" y="29" width="8" height="24" rx="1" fill="#E8B238" stroke="#181715" stroke-width="2" />
+                        </g>
+                        <!-- t: Deep rust red cutout with cream italic serif letter -->
+                        <g class="cutout-tile">
+                            <polygon points="86,6 122,9 120,62 83,60" fill="#A63A28" />
+                            <text x="102" y="51" text-anchor="middle" font-family="'Fraunces', serif" font-style="italic" font-weight="800" font-size="44" fill="#181715" dx="-2" dy="2">t</text>
+                            <text x="102" y="51" text-anchor="middle" font-family="'Fraunces', serif" font-style="italic" font-weight="800" font-size="44" fill="#EFE3C8">t</text>
+                        </g>
+                        <!-- E: Warm cream cutout with crisp white/cream & black outline -->
+                        <g class="cutout-tile">
+                            <polygon points="126,10 166,7 168,60 125,61" fill="#EFE3C8" />
+                            <text x="146" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="41" fill="#181715" dx="-2.5" dy="2.5">E</text>
+                            <text x="146" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="41" fill="#FAF7F2">E</text>
+                        </g>
+                        <!-- R: Ochre/amber cutout with rust red bold R -->
+                        <g class="cutout-tile">
+                            <polygon points="172,12 214,11 216,61 171,59" fill="#E8A234" />
+                            <text x="193" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="41" fill="#181715" dx="-2" dy="2">R</text>
+                            <text x="193" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="41" fill="#B84426">R</text>
+                        </g>
+                        <!-- r: Cream cutout with terracotta serif lowercase r -->
+                        <g class="cutout-tile">
+                            <polygon points="220,10 256,8 255,59 219,60" fill="#EFE3C8" />
+                            <text x="238" y="49" text-anchor="middle" font-family="'Fraunces', serif" font-weight="800" font-size="43" fill="#181715" dx="-2" dy="2">r</text>
+                            <text x="238" y="49" text-anchor="middle" font-family="'Fraunces', serif" font-weight="800" font-size="43" fill="#E07428">r</text>
+                        </g>
+                        <!-- a: Terracotta orange cutout with cream serif lowercase a -->
+                        <g class="cutout-tile">
+                            <polygon points="262,11 306,8 309,60 259,62" fill="#D96B38" />
+                            <text x="284" y="50" text-anchor="middle" font-family="'Fraunces', serif" font-weight="800" font-size="43" fill="#181715" dx="-2" dy="2">a</text>
+                            <text x="284" y="50" text-anchor="middle" font-family="'Fraunces', serif" font-weight="800" font-size="43" fill="#EFE3C8">a</text>
+                        </g>
+                        <!-- Sub-label: EVENT AGENCY -->
+                        <text x="158" y="79" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="10" letter-spacing="4" fill="#181715">PROMOTIONS AGENCY</text>
+                    </svg>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-inkCharcoal/80">
+                    <a href="#about" class="hover:text-terracotta transition-colors py-2">About</a>
+                    <a href="#services" class="hover:text-terracotta transition-colors py-2">Services</a>
+                    <a href="#flagship" class="hover:text-terracotta transition-colors py-2">Field Execution</a>
+                    <a href="#partnerships" class="hover:text-terracotta transition-colors py-2">Campaign Models</a>
+                </nav>
+
+                <!-- Desktop CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-inkCharcoal text-creamCanvas font-display font-bold text-sm hover:bg-rust transition-colors shadow-md">
+                        <span>Partner With Us</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4 text-ochre"></i>
+                    </a>
+                    
+                    <button id="mobile-menu-btn" aria-label="Open Navigation Menu" class="md:hidden p-3 rounded-xl bg-paperCream/70 border border-inkCharcoal/15 text-inkCharcoal hover:bg-paperCream transition-colors">
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden bg-creamCanvas border-b border-inkCharcoal/10 px-4 pt-2 pb-6 space-y-2 shadow-xl">
+            <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-inkCharcoal hover:bg-paperCream/60">About</a>
+            <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-inkCharcoal hover:bg-paperCream/60">Services</a>
+            <a href="#flagship" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-inkCharcoal hover:bg-paperCream/60">Field Execution</a>
+            <a href="#partnerships" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-inkCharcoal hover:bg-paperCream/60">Campaign Models</a>
+            <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-semibold text-inkCharcoal hover:bg-paperCream/60">Contact</a>
+            <div class="pt-2">
+                <a href="#contact" class="mobile-nav-link flex items-center justify-center gap-2 w-full py-3.5 rounded-xl bg-terracotta text-white font-display font-bold text-sm">
+                    <span>Partner With Us</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- 2. HERO SECTION                                                       -->
+    <!-- ===================================================================== -->
+    <section class="relative pt-28 pb-14 md:pt-36 md:pb-20 bg-tactile-grid overflow-hidden">
+        <!-- Warm Decorative Cut-Out Paper Accents -->
+        <div class="pointer-events-none absolute -top-16 right-[-6%] w-80 h-80 rounded-[3rem] rotate-12 bg-ochre/20 blur-2xl"></div>
+        <div class="pointer-events-none absolute top-48 left-[-6%] w-72 h-72 rounded-[3rem] -rotate-12 bg-terracotta/15 blur-2xl"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                
+                <!-- Left Editorial Copy -->
+                <div class="lg:col-span-8">
+                    <!-- Location & Domain Pill -->
+                    <div class="inline-flex flex-wrap items-center gap-2.5 px-4 py-2 rounded-full bg-paperCream border border-inkCharcoal/15 text-xs sm:text-sm font-semibold text-inkCharcoal mb-5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-terracotta"></span>
+                        <span>siterramedia.co.za &bull; Gauteng &bull; Midrand &bull; Johannesburg &bull; Pretoria</span>
+                    </div>
+
+                    <!-- Bold Editorial Headline -->
+                    <h1 class="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl lg:text-[64px] tracking-tight text-inkCharcoal leading-[1.06] mb-5">
+                        Retail Promotions &amp; <span class="text-terracotta underline decoration-ochre decoration-4 underline-offset-8">On-Site Activations</span> That Deliver Results.
+                    </h1>
+
+                    <!-- Subheadline -->
+                    <p class="text-base sm:text-lg md:text-xl text-inkCharcoal/75 max-w-2xl leading-relaxed mb-6">
+                        Siterra connects brands directly with consumers through trained promoters, pop-up stands, street teams, and retail merchandising—supported by disciplined shift coordination and verified proof of execution.
+                    </p>
+
+                    <!-- Primary Hero CTAs -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                        <a href="#partnerships" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-terracotta hover:bg-rust text-white font-display font-bold text-base transition-all shadow-lg shadow-terracotta/25">
+                            <span>Explore Campaign Options</span>
+                            <i data-lucide="arrow-down-right" class="w-5 h-5"></i>
+                        </a>
+                        
+                        <button onclick="openDeckModal()" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-inkCharcoal hover:bg-warmStone text-creamCanvas font-display font-bold text-base transition-all shadow-lg cursor-pointer">
+                            <i data-lucide="presentation" class="w-5 h-5 text-ochre"></i>
+                            <span>Request Campaign Overview</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Tactile Collage Badge Card -->
+                <div class="lg:col-span-4">
+                    <div class="rounded-3xl bg-inkCharcoal text-creamCanvas p-7 sm:p-8 border-2 border-inkCharcoal shadow-2xl relative overflow-hidden">
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="px-3 py-1 rounded-full bg-ochre text-inkCharcoal font-display font-extrabold text-xs uppercase tracking-wider">
+                                Field-Ready Model
+                            </span>
+                            <span class="text-xs font-mono text-paperCream/70">GAUTENG HQ</span>
+                        </div>
+                        
+                        <h2 class="font-display font-extrabold text-2xl text-white leading-snug mb-3">
+                            We Get The Brand From Brief To Floor.
+                        </h2>
+                        <p class="text-sm text-paperCream/80 leading-relaxed mb-6">
+                            From pre-shift briefings and promoter staffing to on-site setup and post-campaign reporting, Siterra manages every operational detail.
+                        </p>
+
+                        <div class="space-y-3 pt-4 border-t border-white/10 text-xs sm:text-sm">
+                            <div class="flex items-center justify-between">
+                                <span class="text-paperCream/70">Core Market</span>
+                                <span class="font-bold text-ochre">Retail &amp; High-Footfall Sites</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-paperCream/70">Operating Model</span>
+                                <span class="font-bold text-white">Project + Retainer</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-paperCream/70">Proof of Execution</span>
+                                <span class="font-bold text-terracotta">Geo-Tagged + Photo Report</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 2B. ABOUT SITERRA                                                     -->
+    <!-- ===================================================================== -->
+    <section id="about" class="py-14 md:py-20 bg-creamCanvas border-b border-inkCharcoal/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                <div class="lg:col-span-4">
+                    <div class="rounded-3xl bg-inkCharcoal text-creamCanvas p-7 sm:p-8 border-2 border-inkCharcoal">
+                        <span class="inline-block px-3 py-1 rounded-full bg-ochre text-inkCharcoal text-xs font-extrabold uppercase tracking-wider">
+                            21-Year-Old Founder
+                        </span>
+                        <p class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-5 leading-tight">
+                            Young.<br>
+                            Black.<br>
+                            Hands-On.
+                        </p>
+                        <p class="text-paperCream/75 text-sm leading-relaxed mt-4">
+                            Built by a young Black entrepreneur who understands promotions from the promoter floor and the activation coordinator’s desk.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-8">
+                    <span class="inline-block px-3 py-1 rounded-md bg-paperCream text-rust font-display font-bold text-xs uppercase tracking-[0.18em]">
+                        About Siterra
+                    </span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-inkCharcoal mt-3 tracking-tight">
+                        Real field experience, applied to disciplined campaign execution.
+                    </h2>
+                    <p class="text-inkCharcoal/75 text-base sm:text-lg mt-4 leading-relaxed">
+                        Siterra is led by a young Black entrepreneur with direct, hands-on experience across the promotions and activation industry. Having worked as both a promoter and an activation coordinator, the founder understands how shoppers respond, how shifts run, and what it takes to manage setup, floor energy, consumer interaction, and closeout.
+                    </p>
+                    <p class="text-inkCharcoal/75 text-base sm:text-lg mt-4 leading-relaxed">
+                        That experience includes support for major brands such as <strong class="text-inkCharcoal">FNB, Sasol, and OLA</strong>, creating practical insight that Siterra applies to structured briefings, punctual staffing, reliable on-site coordination, and clear post-campaign reporting.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6">
+                        <div class="px-4 py-3 rounded-2xl bg-white border border-inkCharcoal/10">
+                            <p class="text-xs text-inkCharcoal/60">Ground Experience</p>
+                            <p class="font-display font-bold text-inkCharcoal mt-1">Promoter</p>
+                        </div>
+                        <div class="px-4 py-3 rounded-2xl bg-white border border-inkCharcoal/10">
+                            <p class="text-xs text-inkCharcoal/60">Campaign Experience</p>
+                            <p class="font-display font-bold text-inkCharcoal mt-1">Activation Coordinator</p>
+                        </div>
+                        <div class="px-4 py-3 rounded-2xl bg-white border border-inkCharcoal/10">
+                            <p class="text-xs text-inkCharcoal/60">Execution Focus</p>
+                            <p class="font-display font-bold text-inkCharcoal mt-1">Verified Results</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. CORE CAPABILITIES / SERVICES (STRICTLY EXCLUDING PRINT LOGISTICS)  -->
+    <!-- ===================================================================== -->
+    <section id="services" class="py-14 md:py-20 bg-white border-y border-inkCharcoal/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="max-w-3xl mb-9">
+                <span class="inline-block px-3 py-1 rounded-md bg-paperCream text-rust font-display font-bold text-xs uppercase tracking-[0.18em]">
+                    Core Capabilities
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-inkCharcoal mt-3 tracking-tight">
+                    Field Execution Built Around Measurable Engagement.
+                </h2>
+                <p class="text-inkCharcoal/70 text-base sm:text-lg mt-4 leading-relaxed">
+                    Siterra combines trained promoters, reliable coordination, and clear reporting to deliver product trials, retail visibility, and direct consumer outreach across Gauteng.
+                </p>
+            </div>
+
+            <!-- 4 Core Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6">
+                
+                <!-- Service 1 -->
+                <div class="editorial-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-terracotta/15 text-terracotta flex items-center justify-center mb-4">
+                            <i data-lucide="sparkles" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl sm:text-2xl text-inkCharcoal mb-3">
+                            In-Store &amp; Retail Promotions
+                        </h3>
+                        <p class="text-inkCharcoal/75 text-sm sm:text-base leading-relaxed mb-4">
+                            Trained promoters station in supermarkets, retail stores, malls, and service points to demonstrate products, distribute samples, assist shoppers, and support immediate purchase conversion.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-inkCharcoal/10 flex flex-wrap gap-2">
+                        <span class="text-xs font-semibold px-3 py-1 rounded-full bg-creamCanvas text-inkCharcoal">Live Demonstrations</span>
+                        <span class="text-xs font-semibold px-3 py-1 rounded-full bg-creamCanvas text-inkCharcoal">Product Sampling</span>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="editorial-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between relative">
+                    <div class="absolute top-6 right-6">
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ochre/25 text-inkCharcoal text-xs font-bold">
+                            <i data-lucide="disc-3" class="w-3.5 h-3.5 text-rust"></i>
+                            On-Site Activation
+                        </span>
+                    </div>
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-ochre/25 text-rust flex items-center justify-center mb-4">
+                            <i data-lucide="music" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl sm:text-2xl text-inkCharcoal mb-3">
+                            Pop-Up Brand Activations
+                        </h3>
+                        <p class="text-inkCharcoal/75 text-sm sm:text-base leading-relaxed mb-4">
+                            Compact, welcoming pop-up stands in malls, shopping centres, campuses, office parks, and commuter hubs for trials, sign-ups, giveaways, and interactive brand touchpoints.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-inkCharcoal/10 flex flex-wrap gap-2">
+                        <span class="text-xs font-semibold px-3 py-1 rounded-full bg-creamCanvas text-inkCharcoal">Trials &amp; Sign-Ups</span>
+                        <span class="text-xs font-semibold px-3 py-1 rounded-full bg-creamCanvas text-inkCharcoal">High-Footfall Sites</span>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="editorial-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-rust/15 text-rust flex items-center justify-center mb-4">
+                            <i data-lucide="video" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl sm:text-2xl text-inkCharcoal mb-3">
+                            Street Teams &amp; Field Campaigns
+                        </h3>
+                        <p class="text-inkCharcoal/75 text-sm sm:text-base leading-relaxed mb-4">
+                            Mobile promotional teams deliver targeted product drops, flyer or voucher distribution, and direct consumer outreach around busy corridors, commuter hubs, and retail nodes.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-inkCharcoal/10 flex flex-wrap gap-2">
+                        <span class="text-xs font-semibold px-3 py-1 rounded-full bg-creamCanvas text-inkCharcoal">Product Drops</span>
+                        <span class="text-xs font-semibold px-3 py-1 rounded-full bg-creamCanvas text-inkCharcoal">Direct Outreach</span>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="editorial-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-paperCream text-inkCharcoal flex items-center justify-center mb-4">
+                            <i data-lucide="compass" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl sm:text-2xl text-inkCharcoal mb-3">
+                            Merchandising &amp; POS Execution
+                        </h3>
+                        <p class="text-inkCharcoal/75 text-sm sm:text-base leading-relaxed mb-4">
+                            On-site placement of promotional displays, shelf visibility checks, stock replenishment support, and photo-verified store reports to keep campaigns visible and accurate.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-inkCharcoal/10 flex flex-wrap gap-2">
+                        <span class="text-xs font-semibold px-3 py-1 rounded-full bg-creamCanvas text-inkCharcoal">Shelf Visibility</span>
+                        <span class="text-xs font-semibold px-3 py-1 rounded-full bg-creamCanvas text-inkCharcoal">Photo-Verified Reports</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. FIELD EXECUTION & PROOF-OF-EXECUTION                               -->
+    <!-- ===================================================================== -->
+    <section id="flagship" class="py-14 md:py-20 bg-inkCharcoal text-creamCanvas relative overflow-hidden">
+        <!-- Subtle Warm Glow -->
+        <div class="pointer-events-none absolute top-0 right-0 w-[480px] h-[480px] rounded-full bg-terracotta/15 blur-[130px]"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                
+                <!-- Left Column: Field Execution Standards -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ochre text-inkCharcoal font-display font-extrabold text-xs uppercase tracking-wider">
+                        <i data-lucide="flame" class="w-3.5 h-3.5"></i>
+                        <span>Field Standards &bull; Siterra Promotions</span>
+                    </div>
+
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-white tracking-tight leading-tight">
+                        Structured Shifts. <span class="text-ochre">Verified Execution.</span>
+                    </h2>
+
+                    <p class="text-paperCream/85 text-base sm:text-lg leading-relaxed">
+                        Every campaign is managed from <strong class="text-white">pre-shift briefing</strong> to final report. Promoters receive clear brand messaging, dress and conduct standards, safety guidance, and campaign targets before going live. Leadership brings hands-on promoter and activation coordination experience across brands including <strong class="text-white">FNB, Sasol, and OLA</strong>.
+                    </p>
+
+                    <!-- Key Event Stats Strip -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+                        <div class="p-4 rounded-2xl bg-warmStone border border-white/10">
+                            <span class="text-xs uppercase tracking-wider text-paperCream/60 block">Pre-Shift</span>
+                            <span class="font-display font-bold text-white text-base mt-1 block">Briefing &amp; Standards</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-warmStone border border-white/10">
+                            <span class="text-xs uppercase tracking-wider text-paperCream/60 block">On-Site</span>
+                            <span class="font-display font-bold text-ochre text-base mt-1 block">Geo-Tagged Check-In</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-warmStone border border-white/10">
+                            <span class="text-xs uppercase tracking-wider text-paperCream/60 block">Closeout</span>
+                            <span class="font-display font-bold text-terracotta text-base mt-1 block">Photo &amp; Result Report</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 flex flex-col sm:flex-row gap-4">
+                        <button onclick="openDeckModal()" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-ochre hover:bg-amber-400 text-inkCharcoal font-display font-extrabold text-sm sm:text-base transition-colors cursor-pointer">
+                            <i data-lucide="file-text" class="w-4 h-4"></i>
+                            <span>View Campaign Overview</span>
+                        </button>
+                        <button onclick="prefillInquiry('Campaign Brief')" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-display font-bold text-sm sm:text-base transition-colors cursor-pointer">
+                            <span>Book an Activation</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Column: Proof-of-Execution Checklist -->
+                <div class="lg:col-span-5">
+                    <div class="rounded-3xl bg-warmStone border border-paperCream/15 p-7 sm:p-8 space-y-5">
+                        <div class="border-b border-white/10 pb-4">
+                            <span class="text-xs font-bold uppercase tracking-widest text-terracotta">Proof of Execution</span>
+                            <h3 class="font-display font-extrabold text-xl sm:text-2xl text-white mt-1">
+                                What Clients Receive
+                            </h3>
+                        </div>
+
+                        <!-- Slot 1 -->
+                        <div class="p-4 rounded-2xl bg-inkCharcoal/80 border border-white/10 flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-terracotta/20 text-terracotta flex items-center justify-center shrink-0 mt-0.5">
+                                <i data-lucide="cup-soda" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-white text-base">Verified Attendance</h4>
+                                <p class="text-xs sm:text-sm text-paperCream/75 mt-1 leading-relaxed">
+                                    Geo-tagged arrival and departure check-ins provide a clear record of promoter attendance and shift timing.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Slot 2 -->
+                        <div class="p-4 rounded-2xl bg-inkCharcoal/80 border border-white/10 flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-ochre/20 text-ochre flex items-center justify-center shrink-0 mt-0.5">
+                                <i data-lucide="smartphone" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-white text-base">Setup Documentation</h4>
+                                <p class="text-xs sm:text-sm text-paperCream/75 mt-1 leading-relaxed">
+                                    Setup photos and live activity records show how the display, stand, or merchandise was executed on site.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Slot 3 -->
+                        <div class="p-4 rounded-2xl bg-inkCharcoal/80 border border-white/10 flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-paperCream/20 text-paperCream flex items-center justify-center shrink-0 mt-0.5">
+                                <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-white text-base">Measured Engagement</h4>
+                                <p class="text-xs sm:text-sm text-paperCream/75 mt-1 leading-relaxed">
+                                    Promoters record interactions, samples, sign-ups, leads, or sales targets for a concise post-campaign summary.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. CAMPAIGN ENGAGEMENT MODELS                                         -->
+    <!-- ===================================================================== -->
+    <section id="partnerships" class="py-14 md:py-20 bg-creamCanvas bg-tactile-grid border-b border-inkCharcoal/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="max-w-3xl mx-auto text-center mb-10">
+                <span class="inline-block px-3 py-1 rounded-md bg-paperCream text-rust font-display font-bold text-xs uppercase tracking-[0.18em]">
+                    Flexible Campaign Engagement
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl md:text-5xl text-inkCharcoal mt-3 tracking-tight">
+                    Project Packages, Multi-Site Rollouts &amp; Monthly Retainers.
+                </h2>
+                <p class="text-inkCharcoal/75 text-base sm:text-lg mt-4 leading-relaxed">
+                    Choose a focused weekend activation, coordinated rollout across multiple locations, or an ongoing promotional retainer with regular merchandising and reporting.
+                </p>
+            </div>
+
+            <!-- 3 Campaign Engagement Models -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 lg:gap-6 items-stretch">
+                
+                <!-- Model 1: Single or Weekend Activation -->
+                <div class="editorial-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between border-2 border-terracotta relative">
+                    <div class="absolute -top-3.5 left-7 px-3.5 py-1 rounded-full bg-terracotta text-white font-display font-extrabold text-xs uppercase tracking-wider">
+                        Single-Day / Weekend
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-rust">Model 01</span>
+                        <h3 class="font-display font-extrabold text-2xl text-inkCharcoal mt-1 mb-2">
+                            Single / Weekend Activation
+                        </h3>
+                        <p class="text-sm text-inkCharcoal/70 mb-6">
+                            A fixed campaign package for a focused launch, promotion, sampling push, or weekend retail campaign.
+                        </p>
+
+                        <div class="space-y-3 mb-6">
+                            <div class="p-4 rounded-2xl bg-paperCream/60 border border-inkCharcoal/10">
+                                <p class="text-xs font-extrabold uppercase tracking-wider text-rust mb-1">Typical Scope</p>
+                                <p class="text-sm text-inkCharcoal/90 font-medium">
+                                    Promoters, on-site coordination, setup and pack-down, and a campaign report.
+                                </p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-creamCanvas border border-inkCharcoal/10">
+                                <p class="text-xs font-extrabold uppercase tracking-wider text-inkCharcoal mb-2">Siterra Delivers</p>
+                                <ul class="text-sm text-inkCharcoal/80 space-y-2.5">
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4 text-terracotta shrink-0 mt-0.5"></i>
+                                        <span>Trained promoter staffing</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4 text-terracotta shrink-0 mt-0.5"></i>
+                                        <span>Pre-shift campaign briefing</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4 text-terracotta shrink-0 mt-0.5"></i>
+                                        <span>Live consumer engagement</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4 text-terracotta shrink-0 mt-0.5"></i>
+                                        <span>Photo and result closeout report</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button onclick="prefillInquiry('Model 1: Single / Weekend Activation')" class="w-full py-3.5 px-5 rounded-xl bg-terracotta hover:bg-rust text-white font-display font-bold text-sm transition-colors cursor-pointer">
+                        Request a Fixed Package
+                    </button>
+                </div>
+
+                <!-- Model 2: Multi-Site Rollout -->
+                <div class="rounded-3xl bg-inkCharcoal text-creamCanvas p-6 sm:p-7 flex flex-col justify-between shadow-2xl border-2 border-inkCharcoal relative">
+                    <div class="absolute -top-3.5 left-7 px-3.5 py-1 rounded-full bg-ochre text-inkCharcoal font-display font-extrabold text-xs uppercase tracking-wider">
+                        Multiple Locations
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-ochre">Model 02</span>
+                        <h3 class="font-display font-extrabold text-2xl text-white mt-1 mb-2">
+                            Multi-Site Rollout
+                        </h3>
+                        <p class="text-sm text-paperCream/75 mb-6">
+                            Coordinated promotional activations across several stores or locations, each tracked for consistent execution.
+                        </p>
+
+                        <div class="space-y-3 mb-6">
+                            <div class="p-4 rounded-2xl bg-warmStone border border-white/10">
+                                <p class="text-xs font-extrabold uppercase tracking-wider text-ochre mb-1">Billing Structure</p>
+                                <p class="text-sm text-white/90 font-medium">
+                                    Per-site / per-day rate, matched to the number of locations and shifts.
+                                </p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-warmStone/60 border border-white/10">
+                                <p class="text-xs font-extrabold uppercase tracking-wider text-terracotta mb-2">Siterra Delivers</p>
+                                <ul class="text-sm text-paperCream/85 space-y-2.5">
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4 text-ochre shrink-0 mt-0.5"></i>
+                                        <span>Matched promoter teams per site</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4 text-ochre shrink-0 mt-0.5"></i>
+                                        <span>Central setup and reporting standards</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4 text-ochre shrink-0 mt-0.5"></i>
+                                        <span>Geo-tagged check-ins and site photos</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4 text-ochre shrink-0 mt-0.5"></i>
+                                        <span>Consistent roll-out across stores</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button onclick="prefillInquiry('Model 2: Multi-Site Rollout')" class="w-full py-3.5 px-5 rounded-xl bg-ochre hover:bg-amber-400 text-inkCharcoal font-display font-extrabold text-sm transition-colors cursor-pointer">
+                        Plan a Multi-Site Rollout
+                    </button>
+                </div>
+
+                <!-- Model 3: Ongoing Promotional Retainer -->
+                <div class="editorial-card rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-rust">Model 03</span>
+                        <h3 class="font-display font-extrabold text-2xl text-inkCharcoal mt-1 mb-2">
+                            Ongoing Promotional Retainer
+                        </h3>
+                        <p class="text-sm text-inkCharcoal/70 mb-6">
+                            A scheduled weekly promotion and merchandising programme for brands that need continuous on-site presence.
+                        </p>
+
+                        <div class="space-y-3 mb-6">
+                            <div class="p-4 rounded-2xl bg-paperCream/60 border border-inkCharcoal/10">
+                                <p class="text-xs font-extrabold uppercase tracking-wider text-rust mb-1">Typical Scope</p>
+                                <p class="text-sm text-inkCharcoal/90 font-medium">
+                                    Scheduled weekly promotions, merchandising checks, and dedicated reporting.
+                                </p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-creamCanvas border border-inkCharcoal/10">
+                                <p class="text-xs font-extrabold uppercase tracking-wider text-inkCharcoal mb-2">Siterra Delivers</p>
+                                <ul class="text-sm text-inkCharcoal/80 space-y-2.5">
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4 text-rust shrink-0 mt-0.5"></i>
+                                        <span>Dedicated campaign scheduling</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4 text-rust shrink-0 mt-0.5"></i>
+                                        <span>Regular store or site visits</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4 text-rust shrink-0 mt-0.5"></i>
+                                        <span>Merchandising and stock checks</span>
+                                    </li>
+                                    <li class="flex items-start gap-2">
+                                        <i data-lucide="check-circle-2" class="w-4 h-4 text-rust shrink-0 mt-0.5"></i>
+                                        <span>Monthly activity and proof report</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button onclick="prefillInquiry('Model 3: Ongoing Promotional Retainer')" class="w-full py-3.5 px-5 rounded-xl bg-inkCharcoal hover:bg-warmStone text-creamCanvas font-display font-bold text-sm transition-colors cursor-pointer">
+                        Discuss a Retainer
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. BRAND PARTNERSHIP INQUIRY FORM                                     -->
+    <!-- ===================================================================== -->
+    <section id="contact" class="py-14 md:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+                
+                <!-- Left Column: Direct Gauteng Agency Contact Info -->
+                <div class="lg:col-span-5 space-y-5">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-md bg-paperCream text-rust font-display font-bold text-xs uppercase tracking-[0.18em]">
+                            Start a Conversation
+                        </span>
+                        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-inkCharcoal mt-3 tracking-tight">
+                            Let’s Put Your Brand In Front Of Consumers.
+                        </h2>
+                        <p class="text-inkCharcoal/75 text-base mt-4 leading-relaxed">
+                            Planning a retail promotion, pop-up, street team, or merchandising rollout? Send us your brief and the Siterra team will respond within 24 hours.
+                        </p>
+                    </div>
+
+                    <!-- Direct Contact Cards -->
+                    <div class="space-y-3">
+                        <div class="p-4 rounded-2xl bg-creamCanvas border border-inkCharcoal/10 flex items-center justify-between gap-4">
+                            <div class="flex items-center gap-4">
+                                <div class="w-11 h-11 rounded-xl bg-terracotta/15 text-terracotta flex items-center justify-center shrink-0">
+                                    <i data-lucide="mail" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-semibold text-inkCharcoal/60">Campaign Enquiries</p>
+                                    <a href="mailto:hello@siterramedia.co.za" class="font-display font-extrabold text-inkCharcoal hover:text-terracotta transition-colors text-sm sm:text-base">
+                                        hello@siterramedia.co.za
+                                    </a>
+                                </div>
+                            </div>
+                            <button onclick="copyEmail()" title="Copy Email Address" class="p-2.5 rounded-xl bg-white hover:bg-paperCream border border-inkCharcoal/10 text-inkCharcoal transition-colors cursor-pointer">
+                                <i data-lucide="copy" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-creamCanvas border border-inkCharcoal/10 flex items-center gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-ochre/25 text-rust flex items-center justify-center shrink-0">
+                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-inkCharcoal/60">Operating Footprint</p>
+                                <p class="font-display font-extrabold text-inkCharcoal text-sm sm:text-base">
+                                    Gauteng &bull; Midrand &bull; Pretoria &bull; Johannesburg
+                                </p>
+                                <p class="text-xs text-inkCharcoal/65 mt-0.5">Gauteng, South Africa &bull; siterramedia.co.za</p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-creamCanvas border border-inkCharcoal/10">
+                            <p class="text-xs font-semibold text-inkCharcoal/60 mb-3">Follow Siterra</p>
+                            <div class="flex flex-wrap gap-2.5">
+                                <a href="https://www.instagram.com/Siterra_sa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white border border-inkCharcoal/10 text-inkCharcoal hover:border-terracotta hover:text-terracotta transition-colors text-sm font-bold">
+                                    <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-none stroke-current" stroke-width="2">
+                                        <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                                        <circle cx="12" cy="12" r="4"></circle>
+                                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                                    </svg>
+                                    <span>@Siterra_sa</span>
+                                </a>
+                                <a href="https://www.tiktok.com/@Siterra_sa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-white border border-inkCharcoal/10 text-inkCharcoal hover:border-terracotta hover:text-terracotta transition-colors text-sm font-bold">
+                                    <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current">
+                                        <path d="M16.8 2c.3 2.1 1.5 3.4 3.6 3.6v3.2a8.6 8.6 0 0 1-3.6-.9v6.3a6 6 0 1 1-5.2-6v3.3a2.8 2.8 0 1 0 2 2.7V2h3.2z"></path>
+                                    </svg>
+                                    <span>@Siterra_sa</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Copy Toast -->
+                    <div id="copy-toast" class="hidden p-3.5 rounded-xl bg-inkCharcoal text-creamCanvas text-xs font-medium flex items-center gap-2">
+                        <i data-lucide="check" class="w-4 h-4 text-ochre"></i>
+                        <span>Copied <strong>hello@siterramedia.co.za</strong> to clipboard!</span>
+                    </div>
+                </div>
+
+                <!-- Right Column: Pre-fillable Campaign Inquiry Form -->
+                <div class="lg:col-span-7">
+                    <div class="rounded-3xl bg-creamCanvas border-2 border-inkCharcoal/10 p-6 sm:p-8 shadow-xl">
+                        
+                        <form id="brand-inquiry-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="brandName" class="block text-xs font-extrabold uppercase tracking-wider text-inkCharcoal/70 mb-2">Brand / Company Name *</label>
+                                    <input type="text" id="brandName" name="brandName" required placeholder="e.g. Score Energy / Yoco"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-white border border-inkCharcoal/15 text-inkCharcoal placeholder-inkCharcoal/35 focus:outline-none focus:border-terracotta transition-colors text-sm">
+                                </div>
+                                <div>
+                                    <label for="contactPerson" class="block text-xs font-extrabold uppercase tracking-wider text-inkCharcoal/70 mb-2">Your Name &amp; Role *</label>
+                                    <input type="text" id="contactPerson" name="contactPerson" required placeholder="e.g. Lerato Khumalo – Brand Manager"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-white border border-inkCharcoal/15 text-inkCharcoal placeholder-inkCharcoal/35 focus:outline-none focus:border-terracotta transition-colors text-sm">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="email" class="block text-xs font-extrabold uppercase tracking-wider text-inkCharcoal/70 mb-2">Work Email *</label>
+                                    <input type="email" id="email" name="email" required placeholder="name@brand.co.za"
+                                        class="w-full px-4 py-3.5 rounded-xl bg-white border border-inkCharcoal/15 text-inkCharcoal placeholder-inkCharcoal/35 focus:outline-none focus:border-terracotta transition-colors text-sm">
+                                </div>
+                                <div>
+                                    <label for="partnershipInterest" class="block text-xs font-extrabold uppercase tracking-wider text-inkCharcoal/70 mb-2">Campaign Model *</label>
+                                    <select id="partnershipInterest" name="partnershipInterest" required
+                                        class="w-full px-4 py-3.5 rounded-xl bg-white border border-inkCharcoal/15 text-inkCharcoal focus:outline-none focus:border-terracotta transition-colors text-sm">
+                                        <option value="Model 1: Single / Weekend Activation">Model 1: Single / Weekend Activation</option>
+                                        <option value="Model 2: Multi-Site Rollout">Model 2: Multi-Site Rollout</option>
+                                        <option value="Model 3: Ongoing Promotional Retainer">Model 3: Ongoing Promotional Retainer</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="campaignTarget" class="block text-xs font-extrabold uppercase tracking-wider text-inkCharcoal/70 mb-2">Target Showcase / Location</label>
+                                <input type="text" id="campaignTarget" name="campaignTarget" placeholder="e.g. 3 Gauteng retail stores or a Gauteng campus activation"
+                                    class="w-full px-4 py-3.5 rounded-xl bg-white border border-inkCharcoal/15 text-inkCharcoal placeholder-inkCharcoal/35 focus:outline-none focus:border-terracotta transition-colors text-sm">
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-xs font-extrabold uppercase tracking-wider text-inkCharcoal/70 mb-2">Campaign Objectives / Requirements *</label>
+                                <textarea id="message" name="message" rows="4" required placeholder="Tell us the locations, dates, promoter needs, sampling goals, or merchandising scope..."
+                                    class="w-full px-4 py-3.5 rounded-xl bg-white border border-inkCharcoal/15 text-inkCharcoal placeholder-inkCharcoal/35 focus:outline-none focus:border-terracotta transition-colors text-sm resize-none"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 px-6 rounded-xl bg-terracotta hover:bg-rust text-white font-display font-extrabold text-base transition-colors shadow-lg shadow-terracotta/20 flex items-center justify-center gap-2 cursor-pointer">
+                                <span>Submit Campaign Brief</span>
+                                <i data-lucide="send" class="w-4 h-4"></i>
+                            </button>
+                        </form>
+
+                        <!-- Instant Confirmation State -->
+                        <div id="form-confirmation" class="hidden text-center py-8 space-y-5">
+                            <div class="w-16 h-16 rounded-2xl bg-terracotta/15 text-terracotta flex items-center justify-center mx-auto">
+                                <i data-lucide="check-circle" class="w-8 h-8"></i>
+                            </div>
+                            <h3 class="font-display font-extrabold text-2xl text-inkCharcoal">
+                                Campaign Inquiry Logged!
+                            </h3>
+                            <p class="text-inkCharcoal/75 text-sm sm:text-base max-w-md mx-auto leading-relaxed">
+                                Thank you, <span id="confirm-name" class="text-rust font-bold">Partner</span>. Our Gauteng team has received the brief for <span id="confirm-brand" class="text-inkCharcoal font-bold">your brand</span> and will reply via <span class="underline decoration-terracotta">hello@siterramedia.co.za</span> shortly.
+                            </p>
+                            <div class="pt-3 flex flex-col sm:flex-row items-center justify-center gap-3">
+                                <button onclick="resetInquiryForm()" class="px-6 py-3 rounded-xl bg-white border border-inkCharcoal/15 text-inkCharcoal text-sm font-bold hover:bg-paperCream transition-colors cursor-pointer">
+                                    Send Another Inquiry
+                                </button>
+                                <a id="mailto-fallback" href="mailto:hello@siterramedia.co.za" class="px-6 py-3 rounded-xl bg-inkCharcoal text-creamCanvas text-sm font-bold hover:bg-rust transition-colors">
+                                    Open in Email App &rarr;
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. EDITORIAL FOOTER WITH CUT-OUT LOGO & SOUNDSBY SUBSIDIARY BADGE     -->
+    <!-- ===================================================================== -->
+    <footer class="bg-creamCanvas border-t border-inkCharcoal/15 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-7 border-b border-inkCharcoal/10">
+                <div class="space-y-3">
+                    <!-- Footer Cut-Out Logo -->
+                    <a href="#" class="logo-group inline-flex flex-col items-start focus:outline-none">
+                        <svg viewBox="0 0 340 86" class="h-12 w-auto overflow-visible" role="img" aria-label="SiTErra EVENT AGENCY">
+                            <g class="cutout-tile">
+                                <polygon points="8,12 48,10 51,60 6,58" fill="#EFE3C8" />
+                                <text x="27" y="49" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="40" fill="#181715" dx="-2" dy="2">S</text>
+                                <text x="27" y="49" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="40" fill="#D96B38">S</text>
+                            </g>
+                            <g class="cutout-tile">
+                                <polygon points="55,8 78,12 80,61 53,59" fill="#E8B238" />
+                                <circle cx="66" cy="20" r="4.5" fill="#D96B38" stroke="#181715" stroke-width="1.2" />
+                                <rect x="62" y="29" width="8" height="24" rx="1" fill="#E8B238" stroke="#181715" stroke-width="2" />
+                            </g>
+                            <g class="cutout-tile">
+                                <polygon points="86,6 122,9 120,62 83,60" fill="#A63A28" />
+                                <text x="102" y="51" text-anchor="middle" font-family="'Fraunces', serif" font-style="italic" font-weight="800" font-size="44" fill="#181715" dx="-2" dy="2">t</text>
+                                <text x="102" y="51" text-anchor="middle" font-family="'Fraunces', serif" font-style="italic" font-weight="800" font-size="44" fill="#EFE3C8">t</text>
+                            </g>
+                            <g class="cutout-tile">
+                                <polygon points="126,10 166,7 168,60 125,61" fill="#EFE3C8" />
+                                <text x="146" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="41" fill="#181715" dx="-2.5" dy="2.5">E</text>
+                                <text x="146" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="41" fill="#FAF7F2">E</text>
+                            </g>
+                            <g class="cutout-tile">
+                                <polygon points="172,12 214,11 216,61 171,59" fill="#E8A234" />
+                                <text x="193" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="41" fill="#181715" dx="-2" dy="2">R</text>
+                                <text x="193" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="41" fill="#B84426">R</text>
+                            </g>
+                            <g class="cutout-tile">
+                                <polygon points="220,10 256,8 255,59 219,60" fill="#EFE3C8" />
+                                <text x="238" y="49" text-anchor="middle" font-family="'Fraunces', serif" font-weight="800" font-size="43" fill="#181715" dx="-2" dy="2">r</text>
+                                <text x="238" y="49" text-anchor="middle" font-family="'Fraunces', serif" font-weight="800" font-size="43" fill="#E07428">r</text>
+                            </g>
+                            <g class="cutout-tile">
+                                <polygon points="262,11 306,8 309,60 259,62" fill="#D96B38" />
+                                <text x="284" y="50" text-anchor="middle" font-family="'Fraunces', serif" font-weight="800" font-size="43" fill="#181715" dx="-2" dy="2">a</text>
+                                <text x="284" y="50" text-anchor="middle" font-family="'Fraunces', serif" font-weight="800" font-size="43" fill="#EFE3C8">a</text>
+                            </g>
+                            <text x="158" y="79" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="10" letter-spacing="4" fill="#181715">PROMOTIONS AGENCY</text>
+                        </svg>
+                    </a>
+                    <div class="flex flex-wrap items-center gap-2.5 pt-1">
+                        <span class="text-xs font-bold px-3 py-1 rounded-full bg-inkCharcoal text-creamCanvas">siterramedia.co.za</span>
+                        <span class="text-xs font-bold px-3 py-1 rounded-full bg-ochre/30 text-inkCharcoal">Gauteng Field Agency</span>
+                    </div>
+                </div>
+
+                <!-- Quick Links & Location -->
+                <div class="flex flex-col sm:items-end gap-4">
+                    <div class="flex flex-wrap items-center gap-6 text-sm font-bold text-inkCharcoal">
+                        <a href="#about" class="hover:text-terracotta transition-colors">About</a>
+                        <a href="#services" class="hover:text-terracotta transition-colors">Services</a>
+                        <a href="#flagship" class="hover:text-terracotta transition-colors">Field Execution</a>
+                        <a href="#partnerships" class="hover:text-terracotta transition-colors">Campaign Models</a>
+                        <a href="#contact" class="hover:text-terracotta transition-colors">Contact</a>
+                    </div>
+                    <p class="text-xs text-inkCharcoal/65">
+                        Midrand &bull; Pretoria &bull; Johannesburg, Gauteng, South Africa
+                    </p>
+                    <div class="flex items-center gap-3 text-xs font-bold">
+                        <a href="https://www.instagram.com/Siterra_sa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-inkCharcoal hover:text-terracotta transition-colors">
+                            <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-none stroke-current" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                                <circle cx="12" cy="12" r="4"></circle>
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                            </svg>
+                            <span>@Siterra_sa</span>
+                        </a>
+                        <span class="text-inkCharcoal/25">&bull;</span>
+                        <a href="https://www.tiktok.com/@Siterra_sa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-inkCharcoal hover:text-terracotta transition-colors">
+                            <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current">
+                                <path d="M16.8 2c.3 2.1 1.5 3.4 3.6 3.6v3.2a8.6 8.6 0 0 1-3.6-.9v6.3a6 6 0 1 1-5.2-6v3.3a2.8 2.8 0 1 0 2 2.7V2h3.2z"></path>
+                            </svg>
+                            <span>@Siterra_sa</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-inkCharcoal/60">
+                <p>&copy; 2026 Siterra &mdash; Promotions &amp; On-Site Activations. All rights reserved.</p>
+                <a href="mailto:hello@siterramedia.co.za" class="font-semibold text-inkCharcoal hover:text-terracotta transition-colors">
+                    hello@siterramedia.co.za
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE 4-SLIDE SPONSORSHIP DECK PREVIEW MODAL                    -->
+    <!-- ===================================================================== -->
+    <div id="deck-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-inkCharcoal/80 backdrop-blur-md">
+        <div class="bg-creamCanvas border-2 border-inkCharcoal rounded-3xl max-w-2xl w-full p-6 sm:p-8 relative shadow-2xl">
+            <button onclick="closeDeckModal()" aria-label="Close Deck Preview" class="absolute top-5 right-5 p-2.5 rounded-xl bg-paperCream hover:bg-terracotta hover:text-white text-inkCharcoal transition-colors cursor-pointer">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <!-- Slide Navigation Header -->
+            <div class="flex items-center gap-2 mb-5">
+                <span class="px-3 py-1 rounded-full bg-terracotta text-white font-display font-extrabold text-xs uppercase tracking-wider">
+                    4-Slide Campaign Overview
+                </span>
+                <span id="slide-counter" class="text-xs font-bold text-inkCharcoal/65">Slide 1 of 4</span>
+            </div>
+
+            <!-- Slide Display Area -->
+            <div id="slide-container" class="rounded-2xl bg-white border border-inkCharcoal/15 p-6 sm:p-7 min-h-[240px] flex flex-col justify-between shadow-inner">
+                <!-- Populated dynamically via JS -->
+            </div>
+
+            <!-- Slide Stepper & Actions -->
+            <div class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-2">
+                    <button onclick="changeSlide(-1)" id="prev-slide-btn" class="px-4 py-2.5 rounded-xl bg-paperCream hover:bg-ochre/40 text-inkCharcoal font-bold text-xs transition-colors cursor-pointer disabled:opacity-40">
+                        &larr; Prev
+                    </button>
+                    <button onclick="changeSlide(1)" id="next-slide-btn" class="px-4 py-2.5 rounded-xl bg-inkCharcoal hover:bg-warmStone text-creamCanvas font-bold text-xs transition-colors cursor-pointer">
+                        Next Slide &rarr;
+                    </button>
+                </div>
+
+                <div class="flex items-center gap-2 w-full sm:w-auto">
+                    <button onclick="copyPitchSummary()" id="copy-pitch-btn" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-paperCream hover:bg-ochre/40 border border-inkCharcoal/15 text-inkCharcoal font-bold text-xs transition-colors cursor-pointer">
+                        <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                        <span>Copy Pitch Summary</span>
+                    </button>
+                    <button onclick="requestDeckAndScroll()" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-terracotta hover:bg-rust text-white font-bold text-xs transition-colors cursor-pointer">
+                        <span>Request Full PDF</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT INTERACTIVITY                                              -->
+    <!-- ===================================================================== -->
+    <script>
+        lucide.createIcons();
+
+        // Mobile Navigation Drawer Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Copy Email Helper (iframe-safe)
+        function copyEmail() {
+            copyTextSafe('hello@siterramedia.co.za');
+            const toast = document.getElementById('copy-toast');
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 3500);
+        }
+
+        function copyTextSafe(text) {
+            const temp = document.createElement('textarea');
+            temp.value = text;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+        }
+
+        // Prefill Inquiry Form & Scroll
+        function prefillInquiry(selection) {
+            const selectEl = document.getElementById('partnershipInterest');
+            const targetEl = document.getElementById('campaignTarget');
+
+            for (let i = 0; i < selectEl.options.length; i++) {
+                if (selectEl.options[i].value.toLowerCase().includes(selection.toLowerCase())) {
+                    selectEl.selectedIndex = i;
+                    break;
+                }
+            }
+            targetEl.value = selection;
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => document.getElementById('brandName').focus(), 550);
+        }
+
+        // Brand Inquiry Form Handling
+        const inquiryForm = document.getElementById('brand-inquiry-form');
+        const formConfirmation = document.getElementById('form-confirmation');
+
+        inquiryForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const brand = document.getElementById('brandName').value.trim();
+            const person = document.getElementById('contactPerson').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const tier = document.getElementById('partnershipInterest').value;
+            const target = document.getElementById('campaignTarget').value.trim();
+            const msg = document.getElementById('message').value.trim();
+
+            document.getElementById('confirm-name').textContent = person;
+            document.getElementById('confirm-brand').textContent = brand;
+
+            const subject = `Campaign Brief: ${brand} – ${tier}`;
+            const body = `Brand: ${brand}\nContact: ${person} (${email})\nCampaign Model: ${tier}\nTarget Location: ${target || 'Gauteng'}\n\nBrief:\n${msg}`;
+            document.getElementById('mailto-fallback').href = `mailto:hello@siterramedia.co.za?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+            const recipientEmail = 'hello@siterramedia.co.za';
+            fetch(`https://formsubmit.co/ajax/${recipientEmail}`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify({
+                    name: person,
+                    email: email,
+                    _subject: subject,
+                    brand: brand,
+                    tier: tier,
+                    target: target || 'Gauteng',
+                    message: body,
+                    _template: 'table',
+                    _replyto: email,
+                    _cc: recipientEmail
+                })
+            })
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('Form submission failed');
+                }
+                return response.json();
+            })
+            .then(() => {
+                inquiryForm.classList.add('hidden');
+                formConfirmation.classList.remove('hidden');
+            })
+            .catch(() => {
+                inquiryForm.classList.add('hidden');
+                formConfirmation.classList.remove('hidden');
+            });
+        });
+
+        function resetInquiryForm() {
+            inquiryForm.reset();
+            formConfirmation.classList.add('hidden');
+            inquiryForm.classList.remove('hidden');
+        }
+
+        // 4-Slide Interactive Campaign Overview Data
+        const deckSlides = [
+            {
+                tag: '01 / AGENCY OVERVIEW',
+                title: 'Siterra — Promotions & On-Site Activations',
+                body: 'Operating from Gauteng, Siterra connects FMCG, food and beverage, financial, telecom, retail, and agency clients with real consumers through reliable on-site execution.',
+                highlight: 'Website: siterramedia.co.za | Direct Desk: hello@siterramedia.co.za'
+            },
+            {
+                tag: '02 / CORE SERVICES',
+                title: 'Retail, Sampling, Pop-Ups & Street Teams',
+                body: 'Siterra delivers in-store promotions, product sampling, pop-up brand stands, street-level campaigns, and merchandising support in high-footfall retail and commuter environments.',
+                highlight: 'Focus: Trained brand ambassadors and disciplined on-site coordination'
+            },
+            {
+                tag: '03 / FIELD EXECUTION',
+                title: 'Briefed Promoters. Controlled Shifts. Clear Standards.',
+                body: 'Every promoter receives a pre-activation briefing covering brand messaging, dress code, conduct, safety, and targets. Operations include punctuality controls, standby coverage, and geo-tagged check-ins.',
+                highlight: 'Activation control: Setup photos, interaction tallies, samples, leads, and sign-ups'
+            },
+            {
+                tag: '04 / COMMERCIAL MODEL',
+                title: 'Project Packages, Rollouts & Retainers',
+                body: 'Engage Siterra for a single or weekend activation, a per-site multi-location rollout, or a monthly promotional retainer. A 50% booking deposit secures promoter staffing and campaign preparation.',
+                highlight: 'Custom materials and venue fees billed transparently at cost plus agreed handling fees'
+            }
+        ];
+
+        let currentSlide = 0;
+        const deckModal = document.getElementById('deck-modal');
+
+        function renderSlide() {
+            const slide = deckSlides[currentSlide];
+            document.getElementById('slide-counter').textContent = `Slide ${currentSlide + 1} of ${deckSlides.length}`;
+            document.getElementById('slide-container').innerHTML = `
+                <div>
+                    <span class="text-xs font-extrabold tracking-widest text-terracotta uppercase">${slide.tag}</span>
+                    <h4 class="font-display font-extrabold text-xl sm:text-2xl text-inkCharcoal mt-2 mb-3">${slide.title}</h4>
+                    <p class="text-sm sm:text-base text-inkCharcoal/80 leading-relaxed">${slide.body}</p>
+                </div>
+                <div class="mt-5 pt-3 border-t border-inkCharcoal/10">
+                    <p class="text-xs font-bold text-rust">${slide.highlight}</p>
+                </div>
+            `;
+            document.getElementById('prev-slide-btn').disabled = currentSlide === 0;
+            document.getElementById('next-slide-btn').textContent = currentSlide === deckSlides.length - 1 ? 'Back to Slide 1' : 'Next Slide →';
+        }
+
+        function changeSlide(delta) {
+            currentSlide = (currentSlide + delta + deckSlides.length) % deckSlides.length;
+            renderSlide();
+        }
+
+        function openDeckModal() {
+            currentSlide = 0;
+            renderSlide();
+            deckModal.classList.remove('hidden');
+            deckModal.classList.add('flex');
+        }
+
+        function closeDeckModal() {
+            deckModal.classList.add('hidden');
+            deckModal.classList.remove('flex');
+        }
+
+        deckModal.addEventListener('click', (e) => {
+            if (e.target === deckModal) closeDeckModal();
+        });
+
+        function copyPitchSummary() {
+            const summaryText = `SITERRA (siterramedia.co.za) — PROMOTIONS & ACTIVATION BRIEF\n\nCore Services:\n- In-store and retail promotions\n- Pop-up brand activations\n- Street teams and field campaigns\n- Merchandising and point-of-sale execution\n\nField Delivery:\n- Vetted promoter roster and pre-shift briefings\n- Geo-tagged check-ins and setup photos\n- Interaction, sample, lead, and sign-up tallies\n- Post-campaign reporting\n\nCommercial Model:\n- Single/weekend activation package\n- Multi-site rollout\n- Monthly promotional retainer\n\nContact: hello@siterramedia.co.za | Gauteng, South Africa`;
+            copyTextSafe(summaryText);
+            const btn = document.getElementById('copy-pitch-btn');
+            const originalHTML = btn.innerHTML;
+            btn.innerHTML = '<span>Copied Summary!</span>';
+            setTimeout(() => { btn.innerHTML = originalHTML; }, 2500);
+        }
+
+        function requestDeckAndScroll() {
+            closeDeckModal();
+            prefillInquiry('Campaign Overview – Full Brief Request');
+        }
+    </script>
+</body>
+</html>
