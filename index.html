@@ -51,6 +51,20 @@
             color: #181715;
             overflow-x: hidden;
         }
+
+        /* Ensure overlays stay closed even if Tailwind CDN styles load late on mobile. */
+        #deck-modal {
+            display: none !important;
+        }
+        #deck-modal.is-open {
+            display: flex !important;
+        }
+        #mobile-menu.hidden {
+            display: none !important;
+        }
+        body.modal-open {
+            overflow: hidden;
+        }
         
         /* Subtle tactile paper grain & architectural grid */
         .bg-tactile-grid {
@@ -970,7 +984,7 @@
     <!-- ===================================================================== -->
     <!-- INTERACTIVE 4-SLIDE SPONSORSHIP DECK PREVIEW MODAL                    -->
     <!-- ===================================================================== -->
-    <div id="deck-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-inkCharcoal/80 backdrop-blur-md">
+    <div id="deck-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-inkCharcoal/80 backdrop-blur-md" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Siterra Media sponsorship deck">
         <div class="bg-creamCanvas border-2 border-inkCharcoal rounded-3xl max-w-2xl w-full p-6 sm:p-8 relative shadow-2xl">
             <button onclick="closeDeckModal()" aria-label="Close Deck Preview" class="absolute top-5 right-5 p-2.5 rounded-xl bg-paperCream hover:bg-terracotta hover:text-white text-inkCharcoal transition-colors cursor-pointer">
                 <i data-lucide="x" class="w-5 h-5"></i>
@@ -1187,15 +1201,27 @@
             renderSlide();
             deckModal.classList.remove('hidden');
             deckModal.classList.add('flex');
+            deckModal.classList.add('is-open');
+            deckModal.setAttribute('aria-hidden', 'false');
+            document.body.classList.add('modal-open');
         }
 
         function closeDeckModal() {
             deckModal.classList.add('hidden');
             deckModal.classList.remove('flex');
+            deckModal.classList.remove('is-open');
+            deckModal.setAttribute('aria-hidden', 'true');
+            document.body.classList.remove('modal-open');
         }
 
         deckModal.addEventListener('click', (e) => {
             if (e.target === deckModal) closeDeckModal();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && deckModal.classList.contains('is-open')) {
+                closeDeckModal();
+            }
         });
 
         function copyPitchSummary() {
